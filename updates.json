@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15T20:45:07+00:00",
+  "updated": "2026-12-16T12:45:30+00:00",
   "items": [
+    {
+      "source": "SEBI",
+      "title": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
+      "date": "2026-12-16",
+      "summary": ""
+    },
+    {
+      "source": "RBI",
+      "title": "Conversion/Switch of Government of India Dated Securities",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
+      "date": "2026-12-16",
+      "summary": "Government of India undertakes conversion/switch operations with market participants as well as with the Reserve Bank with the objective of smoothening its liability profile as well as for market development. As part of these operations,…"
+    },
     {
       "source": "SEBI",
       "title": "Review of Periodic Reporting format for Credit Rating Agencies",
@@ -17,6 +31,69 @@
     },
     {
       "source": "RBI",
+      "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
+      "date": "2026-12-15",
+      "summary": "RBI/2026-27/338 DOR.LIC.REC.No.282/07-01-000/2026-27 December 15, 2026 Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Rural Co-operative Banks…"
+    },
+    {
+      "source": "RBI",
+      "title": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0",
+      "date": "2026-12-15",
+      "summary": "RBI/2026-27/337 DOR.LIC.REC.No.281/07-01-000/2026-27 December 15, 2026 Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Urban Co-operative Banks…"
+    },
+    {
+      "source": "RBI",
+      "title": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
+      "date": "2026-12-15",
+      "summary": "RBI/2026-27/336 DOR.LIC.REC.No.280/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Regional Rural Banks – Branch…"
+    },
+    {
+      "source": "RBI",
+      "title": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
+      "date": "2026-12-15",
+      "summary": "RBI/2026-27/335 DOR.LIC.REC.No.279/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Local Area Banks – Branch…"
+    },
+    {
+      "source": "RBI",
+      "title": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
+      "date": "2026-12-15",
+      "summary": "RBI/2026-27/334 DOR.LIC.REC.No.278/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Payments Banks – Branch…"
+    },
+    {
+      "source": "RBI",
+      "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
+      "date": "2026-12-15",
+      "summary": ""
+    },
+    {
+      "source": "RBI",
+      "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
+      "date": "2026-12-15",
+      "summary": "RBI/2026-27/332 DOR.LIC.REC.No.276/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Commercial Banks – Branch…"
+    },
+    {
+      "source": "RBI",
+      "title": "Swap Facility for FCNR (B) Deposits",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
+      "date": "2026-12-15",
+      "summary": "RBI/2026-27/331 FMOD.MAOG.No.S292/01.06.016/2026-27 December 15, 2026 All Authorised Dealer Category-I Banks Madam / Sir, Swap Facility for FCNR (B) Deposits Please refer to the Reserve Bank notification FMOD.MAOG.NO.S-56/01.06016/2026-27…"
+    },
+    {
+      "source": "RBI",
+      "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
+      "date": "2026-12-15",
+      "summary": "The Reserve Bank had reviewed the Business Correspondent framework for banks and had issued the draft Reserve Bank of India (Branch Authorisation) Amendment Directions on April 06, 2026 , for seeking feedback from stakeholders. 2.…"
+    },
+    {
+      "source": "RBI",
       "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
       "date": "2026-12-11",
@@ -28,76 +105,6 @@
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
       "date": "2026-12-11",
       "summary": "The Reserve Bank of India, in exercise of powers conferred on it under Section 45-IA (6) of the Reserve Bank of India Act, 1934, has cancelled the Certificate of Registration of the following companies. Sr. No. Name of the Company…"
-    },
-    {
-      "source": "RBI",
-      "title": "27 NBFCs surrender their Certificate of Registration to the RBI",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185",
-      "date": "2026-12-11",
-      "summary": "The following 27 Non-Banking Financial Companies (NBFC) have surrendered the Certificate of Registration (CoR) granted to them by the Reserve Bank of India (RBI). The RBI, in exercise of powers conferred on it under Section 45-IA (6) of…"
-    },
-    {
-      "source": "RBI",
-      "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
-      "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
-      "date": "2026-12-11",
-      "summary": "The Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress. An effective grievance redress mechanism is integral to consumer protection and…"
-    },
-    {
-      "source": "RBI",
-      "title": "RBI cancels Certificate of Registration of 36 NBFCs",
-      "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
-      "date": "2026-12-11",
-      "summary": "The Reserve Bank of India, in exercise of powers conferred on it under Section 45-IA (6) of the Reserve Bank of India Act, 1934, has cancelled the Certificate of Registration of the following companies. Sr. No. Name of the Company…"
-    },
-    {
-      "source": "RBI",
-      "title": "27 NBFCs surrender their Certificate of Registration to the RBI",
-      "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185",
-      "date": "2026-12-11",
-      "summary": "The following 27 Non-Banking Financial Companies (NBFC) have surrendered the Certificate of Registration (CoR) granted to them by the Reserve Bank of India (RBI). The RBI, in exercise of powers conferred on it under Section 45-IA (6) of…"
-    },
-    {
-      "source": "RBI",
-      "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
-      "date": "2026-12-10",
-      "summary": "RBI/2026-27/330 DOR.CRE.REC.275/07-03-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026 The Reserve Bank of India being satisfied that it is necessary…"
-    },
-    {
-      "source": "RBI",
-      "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
-      "date": "2026-12-10",
-      "summary": "RBI/2026-27/329 DOR.CRE.REC.274/07-01-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026 Please refer to Reserve Bank of India (Rural Co-operative Banks – Credit…"
-    },
-    {
-      "source": "RBI",
-      "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
-      "date": "2026-12-10",
-      "summary": "RBI/2026-27/328 DOR.CRE.REC.No.273/07-03-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 Table of Contents Introduction Chapter I - Preliminary 1. Short Title…"
-    },
-    {
-      "source": "RBI",
-      "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
-      "date": "2026-12-10",
-      "summary": ""
-    },
-    {
-      "source": "RBI",
-      "title": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
-      "date": "2026-12-10",
-      "summary": "RBI/2026-27/326 FIDD.CO.LBS.BC.No.13/02.08.001/2026-27 December 9, 2026 The Chairman / Managing Director & Chief Executive Officer Lead Bank concerned Madam/ Dear Sir, Re-organisation of districts in the NCT of Delhi - Lead Bank…"
-    },
-    {
-      "source": "RBI",
-      "title": "Final Directions on Concentration Norms of RCBs",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
-      "date": "2026-12-10",
-      "summary": "Reserve Bank vide press release dated August 6, 2026 on “Review of Guidelines on Concentration Risk Management - Rural Co-operative Banks” had issued the following two draft directions seeking feedback from stakeholders: Draft Reserve…"
     },
     {
       "source": "SEBI",
@@ -159,13 +166,6 @@
       "source": "SEBI",
       "title": "Shri Santosh Kumar Shukla takes charge as Executive Director, SEBI",
       "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/shri-santosh-kumar-shukla-takes-charge-as-executive-director-sebi_106020.html",
-      "date": "2026-12-01",
-      "summary": ""
-    },
-    {
-      "source": "SEBI",
-      "title": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
-      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
       "date": "2026-12-01",
       "summary": ""
     },
